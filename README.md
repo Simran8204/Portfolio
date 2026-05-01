@@ -1,8 +1,9 @@
 # Portfolio
 My digital workspace. A custom-built, responsive portfolio documenting my journey through UI engineering, cloud architecture, and scalable software development.
 
-Structure:
-portfolio/
+## Structure:
+
+* portfolio/
 ├── assets/
 │   ├── Simran_resume_.pdf   # downloadable resume here
 │   └── profile.jpg          # Profile image
